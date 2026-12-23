@@ -12,6 +12,7 @@
 /
 ├── index.html
 ├── css/styles.css
+├── img/            # 홈 목록의 작업 썸네일
 └── work/
     ├── kds/
     ├── mykt/

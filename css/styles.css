@@ -258,7 +258,34 @@ h2 {
   aspect-ratio: 1081/681;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: #fff;
+  background: #ebeff5;
+}
+.works__frame img {
+  height: auto;
+}
+.works__frame--kds img,
+.works__frame--mykt img,
+.works__frame--solbiz img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.works__frame--woori-card,
+.works__frame--fund-direct {
+  gap: 5%;
+}
+.works__frame--woori-card img {
+  width: 40.6%;
+}
+.works__frame--woori-card img + img {
+  width: 26.7%;
+}
+.works__frame--fund-direct img {
+  width: 30%;
+  border-radius: 4px;
 }
 .diagram {
   width: 100%;

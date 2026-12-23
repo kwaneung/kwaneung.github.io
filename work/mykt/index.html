@@ -2,163 +2,273 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#eef1f4" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>마이KT 차세대 웹 — 김관응</title>
     <meta
       name="description"
       content="2025년에 마이KT 차세대 웹을 단일 앱으로 구축하며 공통 모듈부터 CI·GitOps까지 맡고, 2026년에 메인·에이전트로 나눠 배포와 장애를 격리한 케이스."
     />
+    <meta name="theme-color" content="#f1f4f7" />
+    <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://kwaneung.github.io/work/mykt/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/styles.css?v=kds1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css?v=calm1" />
   </head>
   <body>
-    <div class="safari-chrome-tint" aria-hidden="true"></div>
     <a class="skip" href="#main">본문으로 건너뛰기</a>
-    <div class="site">
-      <header class="nav" data-nav>
-        <div class="nav__inner">
-          <a class="nav__brand" href="/">김관응</a>
-          <button class="nav__toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
-            <span></span>
-          </button>
-          <ul class="nav__links" id="site-nav">
-            <li><a href="/#work">Work</a></li>
-            <li><a href="/#approach">Approach</a></li>
-            <li><a href="/#contact">Contact</a></li>
-            <li><a class="nav__cta" href="mailto:kwaneung.kim@outlook.com">Email</a></li>
+    <header class="site-header">
+      <a class="site-header__brand" href="/">김관응</a>
+      <nav aria-label="메뉴">
+        <a href="/#work">작업</a><a href="/#approach">일하는 방식</a><a href="/#contact">연락처</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="case-head">
+        <h1>마이KT 차세대 웹</h1>
+        <p class="lede">
+          2025년에 차세대 웹을 단일 앱으로 구축하고, 2026년에 메인과 에이전트로 나눠 배포와 장애를
+          격리했습니다.
+        </p>
+      </section>
+      <dl class="case-meta">
+        <div>
+          <dt>역할</dt>
+          <dd>프론트엔드 설계, 공통 기반, 홈, CI/CD</dd>
+        </div>
+        <div>
+          <dt>기간</dt>
+          <dd>2025.02 – 현재</dd>
+        </div>
+        <div>
+          <dt>규모</dt>
+          <dd>main 커밋 1,952건</dd>
+        </div>
+        <div>
+          <dt>스택</dt>
+          <dd>Next.js, React, Nx, KDS</dd>
+        </div>
+      </dl>
+      <figure class="case-figure">
+        <div class="case-figure__frame">
+          <svg class="diagram diagram--wide" viewBox="0 0 1120 480" role="img" aria-label="Ingress 아래에 메인 앱과 에이전트 앱이 나뉘고, 공통 라이브러리와 BFF를 함께 쓰는 구조">
+            <rect x="56" y="44" width="640" height="60" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="376" y="81.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">Ingress</text>
+            <path d="M206 104V140M546 104V140" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M201 131 206 140 211 131" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M541 131 546 140 551 131" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="56" y="142" width="310" height="104" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="211" y="187.6" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">메인 앱</text>
+            <text x="211" y="213.6" text-anchor="middle" font-size="16" fill="#e4e9f1">홈과 주요 화면</text>
+            <rect x="386" y="142" width="310" height="104" rx="6" fill="#0d4fbf" stroke="#0d4fbf"/>
+            <text x="541" y="187.6" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">에이전트 앱</text>
+            <text x="541" y="213.6" text-anchor="middle" font-size="16" fill="#e4e9f1">AI 챗, 스트리밍</text>
+            <path d="M206 246V282M546 246V282" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M201 273 206 282 211 273" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M541 273 546 282 551 273" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="56" y="284" width="640" height="86" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="376" y="320.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">공통 라이브러리와 BFF</text>
+            <text x="376" y="346.6" text-anchor="middle" font-size="16" fill="#4b5566">fetcher, 네이티브 브릿지, 공유 UI</text>
+            <path d="M376 370V392" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M371 383 376 392 381 383" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="56" y="394" width="640" height="46" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="376" y="424.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">백엔드 서비스</text>
+            <rect x="744" y="44" width="320" height="396" rx="10" fill="#f4f6f9" stroke="#c5cdd7"/>
+            <text x="768" y="80" text-anchor="start" font-size="17" fill="#4b5566">배포</text>
+            <rect x="768" y="98" width="272" height="88" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="904" y="135.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">바뀐 앱만</text>
+            <text x="904" y="161.6" text-anchor="middle" font-size="16" fill="#4b5566">Nx affected</text>
+            <path d="M904 186V214" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M899 205 904 214 909 205" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="768" y="216" width="272" height="88" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="904" y="253.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">이미지 빌드</text>
+            <text x="904" y="279.6" text-anchor="middle" font-size="16" fill="#4b5566">Docker, ACR 캐시</text>
+            <path d="M904 304V332" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M899 323 904 332 909 323" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="768" y="334" width="272" height="88" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="904" y="371.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">GitOps 반영</text>
+            <text x="904" y="397.6" text-anchor="middle" font-size="16" fill="#4b5566">스테이징을 거쳐 운영으로</text>
+          </svg>
+          <svg class="diagram diagram--small" viewBox="0 0 540 340" role="img" aria-label="Ingress 아래에 메인 앱과 에이전트 앱이 나뉘고, 공통 라이브러리와 BFF를 함께 쓰는 구조">
+            <rect x="174" y="28" width="192" height="56" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="270" y="64.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">Ingress</text>
+            <path d="M270 84V106M144 124V106H396V124" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="38" y="124" width="212" height="68" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="144" y="166.6" text-anchor="middle" font-size="24" font-weight="600" fill="#fff">메인 앱</text>
+            <rect x="290" y="124" width="212" height="68" rx="6" fill="#0d4fbf" stroke="#0d4fbf"/>
+            <text x="396" y="166.6" text-anchor="middle" font-size="24" font-weight="600" fill="#fff">에이전트 앱</text>
+            <path d="M144 192V232M396 192V232" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="38" y="232" width="464" height="68" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="270" y="274.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">공통 라이브러리, BFF</text>
+          </svg>
+        </div>
+        <figcaption>
+          2026년에 나눈 구조. 코드는 모노레포에서 공유하고, 배포와 장애의 단위는 앱입니다.
+        </figcaption>
+      </figure>
+      <section class="case-section">
+        <h2>문제</h2>
+        <div>
+          <p class="case-section__lead">
+            AI 챗과 메인은 릴리스 주기가 다른데 함께 배포돼, 챗 변경이 홈 장애로 이어졌습니다.
+          </p>
+          <p>
+            2025년에 홈, 인증, WebView, GitOps를 단일 앱에서 먼저 갖췄고, 2026년에 앱 단위 배포로
+            구조를 바꿨습니다.
+          </p>
+        </div>
+      </section>
+      <section class="case-section">
+        <h2>솔루션</h2>
+        <ul class="solutions">
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3.5 4H20.5V9H3.5Z" />
+              <path d="M3.5 15H10V20.5H3.5ZM14 15H20.5V20.5H14Z" />
+              <path d="M6.7 9V15M17.3 9V15" />
+            </svg>
+            <h3>배포 단위는 앱</h3>
+            <p>코드는 Nx 모노레포에서 공유하고, 메인과 에이전트 가운데 바뀐 앱만 배포합니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 3.5H20V8.5H4ZM4 15.5H20V20.5H4Z" />
+              <path d="M4 12H7M10.5 12H13.5M17 12H20" />
+            </svg>
+            <h3>카드 단위로 격리한 홈</h3>
+            <p>CMS가 카드의 순서와 노출을 정합니다. 카드 하나가 실패해도 홈은 열립니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3 4H9.5V20H3ZM14.5 4H21V20H14.5Z" />
+              <path d="M9.5 9.5H14.5M14.5 14.5H9.5" />
+            </svg>
+            <h3>네이티브 브릿지</h3>
+            <p>네이티브 호출을 Promise API 하나로 감싸고, 로컬에서 쓸 mock을 두었습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="5" cy="12" r="2.4" />
+              <circle cx="12" cy="12" r="2.4" />
+              <circle cx="19" cy="12" r="2.4" fill="currentColor" />
+              <path d="M7.4 12H9.6M14.4 12H16.6" />
+            </svg>
+            <h3>CI부터 GitOps까지</h3>
+            <p>바뀐 앱 확인부터 이미지 빌드, ArgoCD 반영까지 파이프라인을 설계했습니다.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>결정</h2>
+        <ol class="decisions">
+          <li>
+            <h3>계층 규칙을 린트와 CI로 지킵니다</h3>
+            <p>util, data-access, ui, feature 네 계층을 어기면 CI에서 막힙니다.</p>
+          </li>
+          <li>
+            <h3>인증과 장애 처리는 fetcher가 맡습니다</h3>
+            <p>화면마다 복제되던 처리를 한곳에 모아, 화면은 성공 경로에 집중합니다.</p>
+          </li>
+          <li>
+            <h3>앱 전용 로직은 앱이 넘깁니다</h3>
+            <p>앱에만 있는 로직은 밖에서 주입해, 공통 UI가 앱을 몰라도 되게 했습니다.</p>
+          </li>
+          <li>
+            <h3>운영에는 스테이징을 거친 버전만 올립니다</h3>
+            <p>검증하지 않은 커밋이 운영에 가지 않도록 파이프라인에서 막습니다.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="case-section">
+        <h2>결과</h2>
+        <div>
+          <ul class="results results--two">
+            <li>
+              <p class="stat__value">약 8분 → 3분</p>
+              <p class="stat__label">CI 빌드 시간</p>
+              <p class="stat__note">ACR 레이어 캐시와 turbopack 전환</p>
+            </li>
+            <li>
+              <p class="stat__value">1,952</p>
+              <p class="stat__label">main 커밋</p>
+              <p class="stat__note">2026년 12월 기준, 앱 분리 전후 합산</p>
+            </li>
           </ul>
+          <p>
+            메인과 에이전트를 따로 배포해, 챗 릴리스가 홈 장애로 번지지 않게 했습니다. 릴리스 결과는
+            Datadog RUM과 APM으로 확인합니다.
+          </p>
         </div>
-      </header>
-
-      <main id="main">
-        <header class="project-hero">
-          <div class="wrap">
-            <a class="project-hero__back" href="/#work">← Selected work</a>
-            <p class="project-hero__kicker">02 · KT · 2025.02 – Present</p>
-            <h1>마이KT 차세대 웹</h1>
-            <p class="project-hero__lead">
-              2025년에 차세대 웹을 단일 앱으로 구축하며 공통 모듈부터 CI, GitOps 레포의
-              k8s 매니페스트까지 혼자 담당했습니다. 2026년에는 메인과 에이전트로 나눠
-              배포·장애 단위를 앱으로 고정했습니다.
-            </p>
-            <dl class="project-meta">
-              <div>
-                <dt>Role</dt>
-                <dd>FE 설계 · 공통 기반 · 홈 · CI/CD</dd>
-              </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>앱 분리 · SDUI · GitOps</dd>
-              </div>
-              <div>
-                <dt>Stack</dt>
-                <dd>Nx · Next.js · React</dd>
-              </div>
-              <div>
-                <dt>Type</dt>
-                <dd>Enterprise B2C WebView</dd>
-              </div>
-            </dl>
-          </div>
-        </header>
-
-        <article class="prose">
-          <div class="wrap prose__inner">
-            <section class="reveal">
-              <h2>문제</h2>
-              <p>
-                차세대 웹은 2025년에 단일 앱으로 시작했습니다. 홈, 인증, WebView, GitOps를
-                그 앱에서 닫았습니다. 2026년에는 AI 챗과 메인의 릴리스 주기가 달라, 같이
-                배포되면 챗 변경이 홈 장애로 이어졌습니다.
-              </p>
-            </section>
-
-            <section class="reveal">
-              <h2>솔루션</h2>
-              <p>
-                2026년에 코드는 모노레포에서 공유하고, 배포·장애 단위는 앱으로 나눴습니다.
-                메인 앱과 에이전트(AI 챗) 앱을 Ingress로 분리하고, 공통 libs와 BFF로
-                플랫폼을 고정했습니다. 앱을 나눈 뒤에는 Nx affected로 바뀐 앱만 배포합니다.
-              </p>
-              <ul>
-                <li>util → data-access → ui → feature 4계층을 린트/CI로 강제</li>
-                <li>공통 fetcher/BFF로 인증·장애 등 횡단 관심사 중앙화</li>
-                <li>네이티브 브릿지를 Promise API로 추상화하고 로컬 mock 지원</li>
-                <li>홈을 CMS 기반 Server-Driven UI·카드 단위 장애 격리로 재설계</li>
-                <li>Nx affected → Docker → K8s/ArgoCD GitOps·승격 게이트까지 설계</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>결정의 포인트</h2>
-              <ul>
-                <li>홈 전체가 무너지지 않도록 카드 단위 스트리밍·에러 경계로 부분 실패 UX</li>
-                <li>UI 순수성을 위해 앱 전용 로직은 Context 주입으로 분리</li>
-                <li>운영 배포는 스테이징 검증 경로를 파이프라인에서 강제</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>성과</h2>
-              <ul>
-                <li>메인·에이전트 독립 배포로 릴리스·장애 격리</li>
-                <li>CMS 주도 카드 시스템으로 노출·순서를 코드 배포 없이 제어</li>
-                <li>공통 플랫폼과 GitOps로 팀 확장과 운영 자동화 기반 확보</li>
-                <li>ACR 레이어 캐시와 turbopack 전환으로 CI 빌드를 약 8분에서 약 3분으로 줄임</li>
-                <li>Datadog RUM·APM으로 장애 대응·릴리스 피드백 루프 확보</li>
-                <li>리포지토리 핵심 기여자, main 커밋 1,952건 (2026년 12월 기준, 앱 분리 전후 합산)</li>
-              </ul>
-              <blockquote class="quote">
-                2025년에 단일 앱으로 홈·브릿지·GitOps를 닫고, 2026년에 메인과 에이전트로
-                나눠 챗 릴리스가 홈 장애로 번지지 않게 했습니다.
-              </blockquote>
-            </section>
-
-            <section class="reveal">
-              <h2>Stack</h2>
-              <div class="stack-pills">
-                <span>Nx</span>
-                <span>Next.js 16</span>
-                <span>React 19</span>
-                <span>TypeScript</span>
-                <span>Tailwind</span>
-                <span>TanStack Query</span>
-                <span>KDS</span>
-                <span>GitHub Actions</span>
-                <span>Kubernetes</span>
-                <span>ArgoCD</span>
-                <span>Datadog</span>
-              </div>
-            </section>
-          </div>
-        </article>
-
-        <nav class="wrap project-nav" aria-label="프로젝트 이동">
-          <a href="/work/kds/">
-            <small>Previous</small>
-            <strong>KT Design System</strong>
-          </a>
-          <a href="/work/woori-card/">
-            <small>Next</small>
-            <strong>우리카드 유니버셜</strong>
-          </a>
-        </nav>
-      </main>
-
-      <footer class="footer">
-        <div class="wrap footer__inner">
-          <span>© 2026 김관응</span>
-          <a href="/#contact">Contact</a>
-        </div>
-      </footer>
-    </div>
-    <script src="/js/main.js?v=chin8" defer></script>
+      </section>
+      <nav class="pager" aria-label="다른 사례">
+        <a href="/work/kds/"><span>이전 사례</span><b>KT Design System</b></a
+        ><a class="pager__next" href="/work/woori-card/"
+          ><span>다음 사례</span><b>우리카드 유니버셜</b></a
+        >
+      </nav>
+    </main>
+    <footer id="contact">
+      <h2>연락처</h2>
+      <div>
+        <p>함께 만들 제품이 있다면 메일로 연락해 주세요.</p>
+        <p class="contact__mail">
+          <a href="mailto:kwaneung.kim@outlook.com">kwaneung.kim@outlook.com</a>
+        </p>
+        <p class="contact__links">
+          <a href="https://github.com/kwaneung" target="_blank" rel="noopener noreferrer">GitHub</a
+          ><a
+            href="https://www.linkedin.com/in/%EA%B4%80%EC%9D%91-%EA%B9%80-38a293199"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+      <p class="contact__copyright">© 2026 김관응</p>
+    </footer>
   </body>
 </html>

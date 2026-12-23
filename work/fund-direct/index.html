@@ -2,149 +2,250 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#eef1f4" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>수익증권 직접판매 — 김관응</title>
     <meta
       name="description"
       content="신한펀드파트너스 수익증권 직판의 법인 차세대·개인 모바일을 FE·BE·배치·연동까지 전 구간 구축한 케이스."
     />
+    <meta name="theme-color" content="#f1f4f7" />
+    <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://kwaneung.github.io/work/fund-direct/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/styles.css?v=kds1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css?v=calm1" />
   </head>
   <body>
-    <div class="safari-chrome-tint" aria-hidden="true"></div>
     <a class="skip" href="#main">본문으로 건너뛰기</a>
-    <div class="site">
-      <header class="nav" data-nav>
-        <div class="nav__inner">
-          <a class="nav__brand" href="/">김관응</a>
-          <button class="nav__toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
-            <span></span>
-          </button>
-          <ul class="nav__links" id="site-nav">
-            <li><a href="/#work">Work</a></li>
-            <li><a href="/#approach">Approach</a></li>
-            <li><a href="/#contact">Contact</a></li>
-            <li><a class="nav__cta" href="mailto:kwaneung.kim@outlook.com">Email</a></li>
+    <header class="site-header">
+      <a class="site-header__brand" href="/">김관응</a>
+      <nav aria-label="메뉴">
+        <a href="/#work">작업</a><a href="/#approach">일하는 방식</a><a href="/#contact">연락처</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="case-head">
+        <h1>수익증권 직접판매</h1>
+        <p class="lede">
+          은행이나 증권사를 거치지 않고 펀드를 파는 시스템입니다. 법인 차세대와 개인 모바일을
+          화면부터 서버, 배치, 연동까지 구축했습니다.
+        </p>
+      </section>
+      <dl class="case-meta">
+        <div>
+          <dt>역할</dt>
+          <dd>화면, 서버, 배치, 연동 개발</dd>
+        </div>
+        <div>
+          <dt>기간</dt>
+          <dd>2020.06 – 2023.02</dd>
+        </div>
+        <div>
+          <dt>소속</dt>
+          <dd>신한펀드파트너스<br />(구 신한아이타스)</dd>
+        </div>
+        <div>
+          <dt>스택</dt>
+          <dd>XPlatform, JSP, Spring Boot</dd>
+        </div>
+      </dl>
+      <figure class="case-figure">
+        <div class="case-figure__frame">
+          <svg class="diagram diagram--wide" viewBox="0 0 1120 480" role="img" aria-label="법인과 개인 채널이 Spring Boot로 이어지고, 대외 연동과 원장 배치, 운영 알림으로 나뉘는 구조">
+            <rect x="140" y="40" width="400" height="92" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="340" y="79.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">법인 차세대</text>
+            <text x="340" y="105.6" text-anchor="middle" font-size="16" fill="#4b5566">법인 투자자용</text>
+            <rect x="580" y="40" width="400" height="92" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="780" y="79.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">개인 모바일</text>
+            <text x="780" y="105.6" text-anchor="middle" font-size="16" fill="#4b5566">개인 투자자용, 븐크에 적용</text>
+            <path d="M340 132V160H560M780 132V160H560V184" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M555 175 560 184 565 175" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="320" y="186" width="480" height="100" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="560" y="229.6" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">Spring Boot</text>
+            <text x="560" y="255.6" text-anchor="middle" font-size="16" fill="#e4e9f1">JNDI로 관리하는 DB 세션, Oracle</text>
+            <path d="M560 286V316M216 316H904M216 316V340M560 316V340M904 316V340" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M211 331 216 340 221 331" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M555 331 560 340 565 331" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M899 331 904 340 909 331" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="56" y="342" width="320" height="98" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="216" y="384.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">대외 연동</text>
+            <text x="216" y="410.6" text-anchor="middle" font-size="16" fill="#4b5566">AML, 대외기관 API, 방화벽</text>
+            <rect x="400" y="342" width="320" height="98" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="560" y="384.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">원장 배치</text>
+            <text x="560" y="410.6" text-anchor="middle" font-size="16" fill="#4b5566">Spring Cron</text>
+            <rect x="744" y="342" width="320" height="98" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="904" y="384.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">운영 알림</text>
+            <text x="904" y="410.6" text-anchor="middle" font-size="16" fill="#4b5566">관리자 알림, 롤백 방지</text>
+          </svg>
+          <svg class="diagram diagram--small" viewBox="0 0 540 340" role="img" aria-label="법인과 개인 채널이 Spring Boot로 이어지고, 대외 연동과 원장 배치, 운영 알림으로 나뉘는 구조">
+            <path d="M150 96V121H270M390 96V121H270V139M270 201V226M98 244V226H442V244M270 226V244" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <rect x="54" y="34" width="192" height="62" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="150" y="73.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">법인 채널</text>
+            <rect x="294" y="34" width="192" height="62" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="390" y="73.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">개인 모바일</text>
+            <rect x="174" y="139" width="192" height="62" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="270" y="178.6" text-anchor="middle" font-size="24" font-weight="600" fill="#fff">Spring Boot</text>
+            <rect x="24" y="244" width="148" height="62" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="98" y="283.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">대외 연동</text>
+            <rect x="196" y="244" width="148" height="62" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="270" y="283.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">원장 배치</text>
+            <rect x="368" y="244" width="148" height="62" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="442" y="283.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">운영 알림</text>
+          </svg>
+        </div>
+        <figcaption>
+          법인과 개인 채널이 같은 서버를 쓰고, 연동과 배치, 운영 알림이 그 뒤를 받칩니다.
+        </figcaption>
+      </figure>
+      <section class="case-section">
+        <h2>문제</h2>
+        <div>
+          <p class="case-section__lead">
+            새 채널을 만들면서 규제와 연동, 운영까지 함께 풀어야 했습니다.
+          </p>
+          <p>
+            자금세탁방지(AML)와 대외기관 API, 잔고 원장 배치, DB 세션 안정성이 얽혀 있었습니다.
+            화면과 서버를 한 흐름으로 다뤄야 하는 환경이었습니다.
+          </p>
+        </div>
+      </section>
+      <section class="case-section">
+        <h2>솔루션</h2>
+        <ul class="solutions">
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M2.5 4.5H15.5V14.5H2.5Z" />
+              <path d="M6 18H12M9 14.5V18" />
+              <path d="M17.5 8.5H21.5V19.5H15V17" />
+            </svg>
+            <h3>채널 두 개를 새로 구축</h3>
+            <p>법인 차세대와 개인 모바일의 화면과 기능을 만들었습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="5.5" cy="12" r="3" />
+              <circle cx="18.5" cy="5.5" r="2.5" />
+              <circle cx="18.5" cy="18.5" r="2.5" />
+              <path d="M8.2 10.7 16.2 6.6M8.2 13.3 16.2 17.4" />
+            </svg>
+            <h3>AML과 대외기관 연동</h3>
+            <p>방화벽 설정과 연결 로직까지 포함해 API를 연동했습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="8.5" />
+              <path d="M12 7V12L15.5 14" />
+            </svg>
+            <h3>원장 배치</h3>
+            <p>Spring Cron으로 잔고 원장 같은 주기 데이터를 처리했습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M6 16.5V10.5C6 7 8.7 4.5 12 4.5S18 7 18 10.5V16.5L19.5 18H4.5Z" />
+              <path d="M10 20.5H14M12 2.5V4.5" />
+            </svg>
+            <h3>알림과 롤백 방지</h3>
+            <p>에러가 나면 관리자에게 알리고, 잘못된 롤백을 막았습니다.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>결정</h2>
+        <ol class="decisions">
+          <li>
+            <h3>규제와 연동을 제품 기능으로 다뤘습니다</h3>
+            <p>
+              AML과 대외 연동은 화면만으로 끝나지 않아, 방화벽과 배치까지 한 묶음으로 설계했습니다.
+            </p>
+          </li>
+          <li>
+            <h3>DB 세션 관리를 JDBC에서 JNDI로 바꿨습니다</h3>
+            <p>세션이 흔들리면 서비스 전체가 흔들리기 때문입니다.</p>
+          </li>
+          <li>
+            <h3>화면, API, 배치를 한 시스템으로 설계했습니다</h3>
+            <p>구간 사이에 비는 곳이 없도록 같은 관점에서 묶었습니다.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="case-section">
+        <h2>결과</h2>
+        <div>
+          <ul class="result-list">
+            <li>법인과 개인 채널을 화면부터 배치까지 구축했습니다.</li>
+            <li>개인 모바일 시스템은 2022년 11월 BNK자산운용의 앱 븐크에 처음 적용됐습니다.</li>
+            <li>AML, 대외기관 API, 원장 배치를 직접 다뤘습니다.</li>
+            <li>세션, 알림, 롤백 방지로 구축 뒤의 운영 품질을 높였습니다.</li>
           </ul>
         </div>
-      </header>
-
-      <main id="main">
-        <header class="project-hero">
-          <div class="wrap">
-            <a class="project-hero__back" href="/#work">← Selected work</a>
-            <p class="project-hero__kicker">05 · 신한펀드파트너스 · 2020.06 – 2023.02</p>
-            <h1>수익증권 직접판매</h1>
-            <p class="project-hero__lead">
-              법인 차세대·개인 모바일 투자 채널을 XPlatform·JSP·Spring Boot로 프론트·백엔드
-              전 구간 구축하고, AML·대외 API·운영 안정화까지 맡았습니다.
-            </p>
-            <dl class="project-meta">
-              <div>
-                <dt>Role</dt>
-                <dd>Full-stack / SM</dd>
-              </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>신규 구축 · 규제 · 운영</dd>
-              </div>
-              <div>
-                <dt>Stack</dt>
-                <dd>JSP · Spring Boot</dd>
-              </div>
-              <div>
-                <dt>Type</dt>
-                <dd>Fund Direct Sales</dd>
-              </div>
-            </dl>
-          </div>
-        </header>
-
-        <article class="prose">
-          <div class="wrap prose__inner">
-            <section class="reveal">
-              <h2>문제</h2>
-              <p>
-                법인 차세대와 개인 모바일을 새로 올려야 했고, AML·대외기관 API, 잔고 원장
-                배치, DB 세션 안정성, 장애 시 알림·롤백 방지까지 금융 운영 제약이
-                컸습니다. FE와 BE를 구간 넘어 한 흐름으로 다뤄야 하는 환경이었습니다.
-              </p>
-            </section>
-
-            <section class="reveal">
-              <h2>솔루션</h2>
-              <ul>
-                <li>법인·개인 채널별 화면·기능을 신규 구축</li>
-                <li>XPlatform / JSP / Spring Boot로 FE·BE를 한 흐름으로 설계·구현</li>
-                <li>AML·대외 API 연동을 방화벽·연결 로직까지 포함해 제품 기능으로 취급</li>
-                <li>Spring Cron으로 잔고 원장 등 주기 처리</li>
-                <li>JDBC → JNDI 세션 전환과 관리자 알림·롤백 방지로 운영 품질 강화</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>결정의 포인트</h2>
-              <ul>
-                <li>규제·연동을 화면 바깥 부가 작업이 아니라 제품 기능으로 설계</li>
-                <li>세션·알림·롤백 방지로 장애를 운영 가능한 범위로 제한</li>
-                <li>화면·API·Cron·세션을 같은 시스템 관점에서 묶어 구간 사이 빈틈을 줄임</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>성과</h2>
-              <ul>
-                <li>금융권에서 FE·BE·배치·연동 end-to-end 구축</li>
-                <li>AML·대외 API·원장 배치를 포함한 실무 경험</li>
-                <li>출시 후 운영 품질까지 책임지는 구조 정착</li>
-              </ul>
-              <blockquote class="quote">
-                직판 시스템의 법인·개인 채널을 전 구간 구축하고, 규제·연동·배치·운영 안정화까지
-                포함해 출시 후에도 버티는 시스템을 만들었습니다.
-              </blockquote>
-            </section>
-
-            <section class="reveal">
-              <h2>Stack</h2>
-              <div class="stack-pills">
-                <span>JSP</span>
-                <span>jQuery</span>
-                <span>XPlatform</span>
-                <span>Spring Boot</span>
-                <span>Java</span>
-                <span>Oracle</span>
-              </div>
-            </section>
-          </div>
-        </article>
-
-        <nav class="wrap project-nav" aria-label="프로젝트 이동">
-          <a href="/work/solbiz/">
-            <small>Previous</small>
-            <strong>신한 쏠비즈 전면개편</strong>
-          </a>
-          <a href="/work/kds/">
-            <small>Next</small>
-            <strong>KT Design System</strong>
-          </a>
-        </nav>
-      </main>
-
-      <footer class="footer">
-        <div class="wrap footer__inner">
-          <span>© 2026 김관응</span>
-          <a href="/#contact">Contact</a>
-        </div>
-      </footer>
-    </div>
-    <script src="/js/main.js?v=chin8" defer></script>
+      </section>
+      <nav class="pager" aria-label="다른 사례">
+        <a href="/work/solbiz/"><span>이전 사례</span><b>신한 쏠비즈 전면개편</b></a
+        ><a class="pager__next" href="/work/kds/"><span>다음 사례</span><b>KT Design System</b></a>
+      </nav>
+    </main>
+    <footer id="contact">
+      <h2>연락처</h2>
+      <div>
+        <p>함께 만들 제품이 있다면 메일로 연락해 주세요.</p>
+        <p class="contact__mail">
+          <a href="mailto:kwaneung.kim@outlook.com">kwaneung.kim@outlook.com</a>
+        </p>
+        <p class="contact__links">
+          <a href="https://github.com/kwaneung" target="_blank" rel="noopener noreferrer">GitHub</a
+          ><a
+            href="https://www.linkedin.com/in/%EA%B4%80%EC%9D%91-%EA%B9%80-38a293199"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+      <p class="contact__copyright">© 2026 김관응</p>
+    </footer>
   </body>
 </html>

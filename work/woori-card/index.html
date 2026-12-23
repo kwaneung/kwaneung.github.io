@@ -2,151 +2,236 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#eef1f4" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>우리카드 유니버셜 — 김관응</title>
     <meta
       name="description"
       content="우리금융지주 슈퍼앱용 우리카드 WebView 구축과 원트래블 Next.js 내재화를 진행한 채널계 케이스."
     />
+    <meta name="theme-color" content="#f1f4f7" />
+    <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://kwaneung.github.io/work/woori-card/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/styles.css?v=kds1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css?v=calm1" />
   </head>
   <body>
-    <div class="safari-chrome-tint" aria-hidden="true"></div>
     <a class="skip" href="#main">본문으로 건너뛰기</a>
-    <div class="site">
-      <header class="nav" data-nav>
-        <div class="nav__inner">
-          <a class="nav__brand" href="/">김관응</a>
-          <button class="nav__toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
-            <span></span>
-          </button>
-          <ul class="nav__links" id="site-nav">
-            <li><a href="/#work">Work</a></li>
-            <li><a href="/#approach">Approach</a></li>
-            <li><a href="/#contact">Contact</a></li>
-            <li><a class="nav__cta" href="mailto:kwaneung.kim@outlook.com">Email</a></li>
+    <header class="site-header">
+      <a class="site-header__brand" href="/">김관응</a>
+      <nav aria-label="메뉴">
+        <a href="/#work">작업</a><a href="/#approach">일하는 방식</a><a href="/#contact">연락처</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="case-head">
+        <h1>우리카드 유니버셜</h1>
+        <p class="lede">
+          우리금융지주 슈퍼앱에 들어가는 우리카드 WebView를 만들고, 외부에 있던 원트래블 Next.js
+          서비스를 사내로 옮겼습니다.
+        </p>
+      </section>
+      <dl class="case-meta">
+        <div>
+          <dt>역할</dt>
+          <dd>채널계 개발</dd>
+        </div>
+        <div>
+          <dt>기간</dt>
+          <dd>2024.05 – 2025.02</dd>
+        </div>
+        <div>
+          <dt>소속</dt>
+          <dd>SK AX (구 SK C&C)</dd>
+        </div>
+        <div>
+          <dt>스택</dt>
+          <dd>React, Next.js, TypeScript</dd>
+        </div>
+      </dl>
+      <figure class="case-figure">
+        <div class="case-figure__frame">
+          <svg class="diagram diagram--wide" viewBox="0 0 1120 480" role="img" aria-label="슈퍼앱 안에 우리카드 WebView를 만들고, 외부에 있던 원트래블을 사내로 옮긴 구조">
+            <rect x="420" y="40" width="644" height="400" rx="10" fill="#f4f6f9" stroke="#c5cdd7"/>
+            <text x="448" y="78" text-anchor="start" font-size="17" fill="#4b5566">우리금융지주 슈퍼앱과 우리카드 앱</text>
+            <rect x="448" y="98" width="588" height="100" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="742" y="141.6" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">우리카드 WebView</text>
+            <text x="742" y="167.6" text-anchor="middle" font-size="16" fill="#e4e9f1">우리은행 UI/UX 가이드, 대출 화면 고도화</text>
+            <rect x="448" y="218" width="588" height="100" rx="6" fill="#0d4fbf" stroke="#0d4fbf"/>
+            <text x="742" y="261.6" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">원트래블 Next.js</text>
+            <text x="742" y="287.6" text-anchor="middle" font-size="16" fill="#e4e9f1">사내 웹서버, 네이티브 WebView 규약에 맞춤</text>
+            <rect x="448" y="338" width="588" height="78" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="742" y="370.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">공통 모듈</text>
+            <text x="742" y="396.6" text-anchor="middle" font-size="16" fill="#4b5566">Promise AJAX, 공통 컴포넌트와 API</text>
+            <rect x="56" y="218" width="260" height="100" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="186" y="261.6" text-anchor="middle" font-size="21" font-weight="600" fill="#17202c">외부</text>
+            <text x="186" y="287.6" text-anchor="middle" font-size="16" fill="#4b5566">원트래블 소스와 웹서버</text>
+            <path d="M316 268H446" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M437 263 446 268 437 273" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <text x="368" y="254" text-anchor="middle" font-size="16" fill="#4b5566">내재화</text>
+          </svg>
+          <svg class="diagram diagram--small" viewBox="0 0 540 340" role="img" aria-label="슈퍼앱 안에 우리카드 WebView를 만들고, 외부에 있던 원트래블을 사내로 옮긴 구조">
+            <rect x="210" y="30" width="306" height="280" rx="10" fill="#f4f6f9" stroke="#c5cdd7"/>
+            <text x="230" y="64" text-anchor="start" font-size="18" fill="#4b5566">슈퍼앱, 사내</text>
+            <rect x="230" y="84" width="266" height="82" rx="6" fill="#17202c" stroke="#17202c"/>
+            <text x="363" y="133.6" text-anchor="middle" font-size="24" font-weight="600" fill="#fff">우리카드 WebView</text>
+            <rect x="230" y="196" width="266" height="82" rx="6" fill="#0d4fbf" stroke="#0d4fbf"/>
+            <text x="363" y="245.6" text-anchor="middle" font-size="24" font-weight="600" fill="#fff">원트래블</text>
+            <rect x="24" y="196" width="136" height="82" rx="6" fill="#fff" stroke="#c5cdd7"/>
+            <text x="92" y="245.6" text-anchor="middle" font-size="24" font-weight="600" fill="#17202c">외부</text>
+            <path d="M160 237H228" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+            <path d="M219 232 228 237 219 242" fill="none" stroke="#8a97a8" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <figcaption>
+          두 갈래의 일. 우리카드 WebView를 새로 만들고, 원트래블은 외부에서 사내로 옮겼습니다.
+        </figcaption>
+      </figure>
+      <section class="case-section">
+        <h2>문제</h2>
+        <div>
+          <p class="case-section__lead">한 프로젝트 안에 성격이 다른 두 가지 일이 있었습니다.</p>
+          <p>
+            슈퍼앱에서는 은행의 UI 가이드와 금융 규정을 지키며 카드 화면을 만들어야 했습니다.
+            원트래블은 소스와 배포가 외부에 있어 수정이 느렸습니다.
+          </p>
+        </div>
+      </section>
+      <section class="case-section">
+        <h2>솔루션</h2>
+        <ul class="solutions">
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M7 2.5H17V21.5H7Z" />
+              <path d="M10.5 18.5H13.5M7 6H17" />
+            </svg>
+            <h3>슈퍼앱 WebView</h3>
+            <p>
+              우리은행 UI/UX 가이드에 맞춰 우리카드 화면과 흐름을 만들고, 대출 영역을
+              고도화했습니다.
+            </p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3.5 4H20.5V10H3.5ZM3.5 14H20.5V20H3.5Z" />
+              <path d="M7 7H9M7 17H9M13 7H17.5M13 17H17.5" />
+            </svg>
+            <h3>원트래블 내재화</h3>
+            <p>Next.js 소스와 웹서버를 사내로 옮기고, 빌드와 배포를 자체 운영으로 바꿨습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3.5 8V3.5H8M16 3.5H20.5V8M20.5 16V20.5H16M8 20.5H3.5V16" />
+              <path d="M8 8H16V16H8Z" />
+            </svg>
+            <h3>네이티브 규약에 맞춤</h3>
+            <p>우리카드 네이티브 WebView에 맞게 라우팅, 연동, UI를 다시 맞췄습니다.</p>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3.5 13H11V20.5H3.5ZM13 13H20.5V20.5H13ZM8.2 3.5H15.8V11H8.2Z" />
+            </svg>
+            <h3>공통 모듈 정리</h3>
+            <p>콜백으로 얽힌 AJAX를 Promise로 바꾸고, 중복된 컴포넌트와 API를 합쳤습니다.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="case-section">
+        <h2>결정</h2>
+        <ol class="decisions">
+          <li>
+            <h3>두 일의 범위를 나눴습니다</h3>
+            <p>하나는 WebView 구축, 다른 하나는 Next.js 소유권 이전으로 정했습니다.</p>
+          </li>
+          <li>
+            <h3>WebView에 맞추는 일을 따로 두었습니다</h3>
+            <p>외부 소스를 그대로 넣으면 WebView에서 깨지기 때문입니다.</p>
+          </li>
+          <li>
+            <h3>구조 정리를 함께 진행했습니다</h3>
+            <p>콜백과 중복 API가 쌓이면 내재화한 뒤에도 유지보수 비용이 커집니다.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="case-section">
+        <h2>결과</h2>
+        <div>
+          <ul class="result-list">
+            <li>슈퍼앱에 들어가는 우리카드 WebView를 구축했습니다.</li>
+            <li>외부에 기대던 원트래블을 자체 운영으로 전환했습니다.</li>
+            <li>공통 모듈로 재사용과 유지보수가 쉬워졌습니다.</li>
           </ul>
         </div>
-      </header>
-
-      <main id="main">
-        <header class="project-hero">
-          <div class="wrap">
-            <a class="project-hero__back" href="/#work">← Selected work</a>
-            <p class="project-hero__kicker">03 · SK AX · 2024.05 – 2025.02</p>
-            <h1>우리카드 유니버셜</h1>
-            <p class="project-hero__lead">
-              우리금융지주 슈퍼앱에 들어갈 우리카드 WebView를 구축하고, 외부 원트래블
-              Next.js 소스를 내재화해 자체 운영·네이티브 WebView 정합까지 맞췄습니다.
-            </p>
-            <dl class="project-meta">
-              <div>
-                <dt>Role</dt>
-                <dd>채널계 · WebView / 내재화</dd>
-              </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>슈퍼앱 · 대출 UX · 소유권</dd>
-              </div>
-              <div>
-                <dt>Stack</dt>
-                <dd>React · Next.js · TS</dd>
-              </div>
-              <div>
-                <dt>Type</dt>
-                <dd>Financial Hybrid</dd>
-              </div>
-            </dl>
-          </div>
-        </header>
-
-        <article class="prose">
-          <div class="wrap prose__inner">
-            <section class="reveal">
-              <h2>문제</h2>
-              <p>
-                프로젝트는 두 축이었습니다. 슈퍼앱 안에 우리카드 영역을 WebView로 넣으면서
-                금융 UI/UX·규정을 지켜야 했고, 외부에 있던 원트래블 Next.js는 수정 속도와
-                소유권이 떨어져 내재화가 필요했습니다.
-              </p>
-            </section>
-
-            <section class="reveal">
-              <h2>솔루션</h2>
-              <ul>
-                <li>우리은행 UI/UX 가이드 기반 WebView 화면·플로우 대응</li>
-                <li>대출 영역 UI/UX·기능 고도화</li>
-                <li>Promise AJAX로 콜백 지옥을 정리하고 공통 컴포넌트·API 재구성</li>
-                <li>Styled Components 구조 개선과 웹 표준·접근성 향상</li>
-                <li>원트래블 Next.js 소스·웹서버를 사내로 이전 후 자체 운영</li>
-                <li>네이티브 WebView 규약에 맞게 라우팅·연동·UI 재맞춤</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>결정의 포인트</h2>
-              <ul>
-                <li>성격이 다른 두 축을 WebView 구축과 Next.js 소유권 이전으로 범위를 고정</li>
-                <li>내재화 후 WebView 정합을 별도 단계로 두어 깨짐을 방지</li>
-                <li>구조 정리(Promise AJAX·공통 모듈)를 함께 진행해 이후 유지보수 비용을 줄임</li>
-              </ul>
-            </section>
-
-            <section class="reveal">
-              <h2>성과</h2>
-              <ul>
-                <li>슈퍼앱용 우리카드 WebView 구축</li>
-                <li>외부 Next.js 의존을 제거하고 자체 운영 체계로 전환</li>
-                <li>공통 모듈화로 재사용성·유지보수성 개선</li>
-              </ul>
-              <blockquote class="quote">
-                슈퍼앱 WebView 구축과 원트래블 Next.js 내재화를 병렬로 완수하며, 대출 UX
-                고도화와 공통 모듈 정리까지 함께 수행했습니다.
-              </blockquote>
-            </section>
-
-            <section class="reveal">
-              <h2>Stack</h2>
-              <div class="stack-pills">
-                <span>JavaScript</span>
-                <span>TypeScript</span>
-                <span>React</span>
-                <span>Next.js</span>
-                <span>jQuery</span>
-                <span>Styled Components</span>
-                <span>Java</span>
-              </div>
-            </section>
-          </div>
-        </article>
-
-        <nav class="wrap project-nav" aria-label="프로젝트 이동">
-          <a href="/work/mykt/">
-            <small>Previous</small>
-            <strong>마이KT 차세대 웹</strong>
-          </a>
-          <a href="/work/solbiz/">
-            <small>Next</small>
-            <strong>신한 쏠비즈 전면개편</strong>
-          </a>
-        </nav>
-      </main>
-
-      <footer class="footer">
-        <div class="wrap footer__inner">
-          <span>© 2026 김관응</span>
-          <a href="/#contact">Contact</a>
-        </div>
-      </footer>
-    </div>
-    <script src="/js/main.js?v=chin8" defer></script>
+      </section>
+      <nav class="pager" aria-label="다른 사례">
+        <a href="/work/mykt/"><span>이전 사례</span><b>마이KT 차세대 웹</b></a
+        ><a class="pager__next" href="/work/solbiz/"
+          ><span>다음 사례</span><b>신한 쏠비즈 전면개편</b></a
+        >
+      </nav>
+    </main>
+    <footer id="contact">
+      <h2>연락처</h2>
+      <div>
+        <p>함께 만들 제품이 있다면 메일로 연락해 주세요.</p>
+        <p class="contact__mail">
+          <a href="mailto:kwaneung.kim@outlook.com">kwaneung.kim@outlook.com</a>
+        </p>
+        <p class="contact__links">
+          <a href="https://github.com/kwaneung" target="_blank" rel="noopener noreferrer">GitHub</a
+          ><a
+            href="https://www.linkedin.com/in/%EA%B4%80%EC%9D%91-%EA%B9%80-38a293199"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+      <p class="contact__copyright">© 2026 김관응</p>
+    </footer>
   </body>
 </html>

@@ -3,7 +3,7 @@
 김관응 — Product Engineer 포트폴리오.
 
 - 사이트: https://kwaneung.github.io/
-- 구성: 정적 HTML/CSS/JS (빌드 없음)
+- 구성: 정적 HTML/CSS (빌드와 스크립트 없음)
 - 배포: GitHub Pages · branch `main` · `/` (root)
 
 ## 구조
@@ -12,7 +12,6 @@
 /
 ├── index.html
 ├── css/styles.css
-├── js/main.js
 └── work/
     ├── kds/
     ├── mykt/
